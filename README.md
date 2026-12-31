@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ThreadWise — AI Dressing Stylist Agent
 
 A student-friendly AI outfit colour assistant built with **Python, FastAPI, Groq API and HTML/CSS/JavaScript**.
@@ -215,3 +216,6 @@ Official Vercel guide: https://vercel.com/docs/frameworks/backend/fastapi
 ## 10. Important student note
 
 The AI model writes the explanation, while local Python tools do the colour checking and ranking. This design is easier to understand, more predictable, and avoids pretending that a subjective style score is an objective fact.
+=======
+# OUTFIT
+>>>>>>> 2baa41e55d8050f05c21e37eaa071e78ec06d18e
